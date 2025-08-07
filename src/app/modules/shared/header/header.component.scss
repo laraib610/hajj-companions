@@ -1,0 +1,30 @@
+.sup-header{
+    background-color: #2F4156;
+    
+}
+.small-card{
+    width: max-content;
+    border: 2px solid #445A74;
+    color: white;
+    font-size: 11px;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}.nav-link{
+    font-family: 'Inter';
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+// leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: #2F4156;
+
+
+}
+.active .nav-link{
+    color:#00637C;
+    text-decoration: underline;
+}
